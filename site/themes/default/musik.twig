@@ -1,0 +1,20 @@
+{% extends "main.twig" %}
+
+{% block content %}
+{{ content.default|trim_code_newline|raw }}
+{% for section in site.data.albums.sections %}
+<h2>{{ section.heading }}</h2>
+
+<p>
+{% for album in section.albums %}
+<div class="album">
+    {% if album.image %}<img src="{{ album.image }}"{% if album.width %} width="{{ album.width }}"{% endif %} alt="">{% endif %}
+    <{{ album.titleTag }}>{{ album.title }}</{{ album.titleTag }}><br>
+    {% for line in album.lines %}{{ line }}{% if not loop.last %}<br>{% endif %}{% endfor %}
+</div>
+{% endfor %}
+<div style="clear:both"></div>
+
+</p>
+{% endfor %}
+{% endblock %}

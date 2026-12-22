@@ -1,0 +1,254 @@
+{
+    "sections": [
+        {
+            "heading": "Bassist",
+            "albums": [
+                {
+                    "image": "/media/covers/acousim.jpg",
+                    "width": 117,
+                    "titleTag": "b",
+                    "title": "Acousim",
+                    "lines": [
+                        "Pop / Jazz",
+                        "2009"
+                    ]
+                },
+                {
+                    "image": "/media/covers/one-voice-in-switzerland.jpeg",
+                    "width": 117,
+                    "titleTag": "b",
+                    "title": "One Voice In Switzerland",
+                    "lines": [
+                        "Various",
+                        "2005"
+                    ]
+                },
+                {
+                    "image": "/media/covers/katy-winter-private.jpeg",
+                    "width": 117,
+                    "titleTag": "b",
+                    "title": "Katy Winter",
+                    "lines": [
+                        "Private",
+                        "Pop",
+                        "2004"
+                    ]
+                },
+                {
+                    "image": "/media/covers/marcel-haag-von-den-fluessen.jpg",
+                    "width": 117,
+                    "titleTag": "b",
+                    "title": "Marcel Haag",
+                    "lines": [
+                        "Von den Flüssen",
+                        "Liedermacher",
+                        "2004"
+                    ]
+                },
+                {
+                    "image": "/media/covers/mizan.gif",
+                    "width": null,
+                    "titleTag": "b",
+                    "title": "Mizan",
+                    "lines": [
+                        "Angelized",
+                        "TripHop",
+                        "2000"
+                    ]
+                },
+                {
+                    "image": "/media/covers/splitternacht_tauchstation.gif",
+                    "width": null,
+                    "titleTag": "b",
+                    "title": "Splitternacht",
+                    "lines": [
+                        "Tauchstation",
+                        "Hip-Jazz",
+                        "1999"
+                    ]
+                },
+                {
+                    "image": "/media/covers/ziitlos.gif",
+                    "width": null,
+                    "titleTag": "b",
+                    "title": "Ziitlos",
+                    "lines": [
+                        "Adonia-Verlag",
+                        "Musical",
+                        "1999"
+                    ]
+                },
+                {
+                    "image": "/media/covers/luna_samo_svoja.gif",
+                    "width": null,
+                    "titleTag": "b",
+                    "title": "Luna",
+                    "lines": [
+                        "Samo Svoja",
+                        "Pop / Dance",
+                        "1998"
+                    ]
+                },
+                {
+                    "image": "/media/covers/the_gregorian_wall_risk.gif",
+                    "width": null,
+                    "titleTag": "b",
+                    "title": "Gregorian Wall (The)",
+                    "lines": [
+                        "Risk",
+                        "Rock",
+                        "1998"
+                    ]
+                },
+                {
+                    "image": "/media/covers/kreon_kreis_ensemble.gif",
+                    "width": null,
+                    "titleTag": "b",
+                    "title": "Kreon Kreis Ensemble",
+                    "lines": [
+                        "Music",
+                        "Klassik-Jazz",
+                        "1998"
+                    ]
+                },
+                {
+                    "image": "/media/covers/risch_schyn.gif",
+                    "width": null,
+                    "titleTag": "b",
+                    "title": "Risch",
+                    "lines": [
+                        "Schyn",
+                        "Mundart",
+                        "1998"
+                    ]
+                },
+                {
+                    "image": "/media/covers/multiple_box.gif",
+                    "width": null,
+                    "titleTag": "b",
+                    "title": "MultipleBox",
+                    "lines": [
+                        "Com&Com",
+                        "Fusion",
+                        "1998"
+                    ]
+                },
+                {
+                    "image": "/media/covers/splitternacht_viel_nichts.gif",
+                    "width": null,
+                    "titleTag": "b",
+                    "title": "Splitternacht",
+                    "lines": [
+                        "Viel Nichts",
+                        "Hip-Jazz",
+                        "1997"
+                    ]
+                },
+                {
+                    "image": "/media/covers/story_of_jazz.gif",
+                    "width": null,
+                    "titleTag": "b",
+                    "title": "Hangar21",
+                    "lines": [
+                        "The Story Of Jazz",
+                        "Jazz-Sampler",
+                        "1997"
+                    ]
+                },
+                {
+                    "image": "/media/covers/ypsilon.gif",
+                    "width": null,
+                    "titleTag": "b",
+                    "title": "Ypsilon",
+                    "lines": [
+                        "1996",
+                        "Kunst-Rock"
+                    ]
+                },
+                {
+                    "image": "/media/covers/abaqua.gif",
+                    "width": null,
+                    "titleTag": "b",
+                    "title": "Abaqua",
+                    "lines": [
+                        "Abaqua",
+                        "Latin / Salsa",
+                        "1995"
+                    ]
+                },
+                {
+                    "image": null,
+                    "width": null,
+                    "titleTag": "strong",
+                    "title": "Tilt Rocktheater",
+                    "lines": [
+                        "Roboffen",
+                        "Rockmusical",
+                        "1995"
+                    ]
+                },
+                {
+                    "image": "/media/covers/laborliebe.gif",
+                    "width": null,
+                    "titleTag": "strong",
+                    "title": "Tilt Rocktheater",
+                    "lines": [
+                        "Laborliebe",
+                        "Rockmusical",
+                        "1994"
+                    ]
+                },
+                {
+                    "image": "/media/covers/pauls_diary.gif",
+                    "width": null,
+                    "titleTag": "b",
+                    "title": "Seasick",
+                    "lines": [
+                        "Paul's Diary",
+                        "Pop",
+                        "1991"
+                    ]
+                },
+                {
+                    "image": null,
+                    "width": null,
+                    "titleTag": "strong",
+                    "title": "Three For Alice",
+                    "lines": [
+                        "Three For Alice",
+                        "Rock",
+                        "2000"
+                    ]
+                }
+            ]
+        },
+        {
+            "heading": "Tontechniker",
+            "albums": [
+                {
+                    "image": "/media/covers/querschnitt_2te_cede.gif",
+                    "width": null,
+                    "titleTag": "b",
+                    "title": "Querschnitt",
+                    "lines": [
+                        "2Te CeDe",
+                        "Various",
+                        "Tontechnik",
+                        "2000"
+                    ]
+                },
+                {
+                    "image": "/media/covers/querschnitt_1.gif",
+                    "width": null,
+                    "titleTag": "b",
+                    "title": "Quärschnitt",
+                    "lines": [
+                        "Various",
+                        "Tontechnik",
+                        "1998"
+                    ]
+                }
+            ]
+        }
+    ]
+}

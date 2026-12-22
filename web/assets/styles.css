@@ -491,3 +491,30 @@ img.lazy[data-src] {
 .github {
     float: right;
 }
+
+/* Home page: markdown content instead of inline styles */
+.main.page-home > h2:first-child {
+    text-transform: none;
+}
+
+.main.page-home > p:nth-of-type(2),
+.main.page-home > p:nth-of-type(3) {
+    margin-top: 0.85rem;
+}
+
+.main.page-home strong {
+    color: var(--text-strong);
+    font-weight: bold;
+}
+
+.main.page-portfolio strong {
+    color: var(--text-strong);
+    font-weight: bold;
+}
+
+/* article images: replaces the old .img-responsive class (markdown images have no class) */
+.articles img {
+    width: 100%;
+    height: auto;
+    display: block;
+}

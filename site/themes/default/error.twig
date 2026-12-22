@@ -1,0 +1,24 @@
+{% extends "main.twig" %}
+
+{% block content %}
+<div>
+{% if error.code == 404 %}
+    <h2>Uups?!</h2>
+    <p>Die aufgerufene Seite gibt es nicht mehr oder hat es nie gegeben.</p>
+    <p>Was kannst du tun?</p>
+    <ul style="margin-top:0">
+        <li>Nutze die Zurück-Taste des Browsers</li>
+        <li>Navigiere zurück zur <a href="/">Startseite</a></li>
+    </ul>
+{% else %}
+    <h2>Grmpf?!</h2>
+    <p>Es ist ein Serverfehler {{ error.code }} aufgetreten.</p>
+    <p>Was kannst du tun?</p>
+    <ul style="margin-top:0">
+        <li>Auf bessere Zeiten warten</li>
+        <li>Nochmal versuchen</li>
+        <li>Einen Kaffee trinken ;-)</li>
+    </ul>
+{% endif %}
+</div>
+{% endblock %}

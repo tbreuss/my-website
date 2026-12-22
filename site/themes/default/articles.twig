@@ -1,0 +1,12 @@
+{% extends "main.twig" %}
+
+{% block content %}
+<div class="articles">
+    <h2>Artikel</h2>
+    <div>
+        {% for article in query(site.page_list).where('type=article').order('-created_at').all() %}
+            <p><a href="{{ page_url(article.route) }}">{{ article.title }}</a><br>{{ article.abstract }}</p>
+        {% endfor %}
+    </div>
+</div>
+{% endblock %}

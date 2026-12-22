@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="google-site-verification" content="tAP5VtcpL3YMRki-uW5DJlXlu8kQSqCRKVHZTHBmhkQ">
+    <title>{% if error is defined %}{{ error.code == 404 ? 'Seite nicht gefunden' : 'Fehler' }} // Thomas Breuss{% else %}{{ page.browser_title|default('Thomas Breuss') }}{% endif %}</title>
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+    <link rel="preload" href="/assets/fonts/gentium-book-basic-v8-latin-regular.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/open-sans-condensed-v12-latin-300.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/open-sans-condensed-v12-latin-700.woff2" as="font" type="font/woff2" crossorigin>
+    <script>
+      try {
+        var theme = localStorage.getItem('theme');
+        if (theme === 'light' || theme === 'dark') {
+          document.documentElement.setAttribute('data-theme', theme);
+        }
+      } catch (e) {}
+    </script>
+    <link href="/assets/styles.css" rel="stylesheet">
+</head>
+<body>
+<div class="app">
+    <header class="site-header">
+        <h1 class="site-title"><a href="/"><span class="title-text">Thomas Breuss</span></a></h1>
+        <nav class="site-navigation">
+            {% apply spaceless %}
+            <ul>
+                {% set route = page.route ?? '' %}
+                <li class="site-navigation__portfolio"><a href="/portfolio"{% if route == 'portfolio' %} class="active"{% endif %}>Portfolio</a></li>
+                <li class="site-navigation__artikel"><a href="/artikel"{% if route starts with 'artikel' %} class="active"{% endif %}>Artikel</a></li>
+                <li class="site-navigation__erlebnisse"><a href="/erlebnisse"{% if route == 'erlebnisse' %} class="active"{% endif %}>Erlebnisse</a></li>
+                <li><button class="theme-toggle" type="button" aria-label="Hell/Dunkel umschalten" title="Hell/Dunkel umschalten"></button></li>
+            </ul>
+            {% endapply %}
+        </nav>
+    </header>
+    <div class="main{% if page.layout == 'home' %} page-home{% elseif page.route is defined and page.route %} page-{{ page.route|replace({'/': '-'}) }}{% endif %}">
+        {% block content %}{% endblock %}
+    </div>
+    <div class="site-footer">
+        <p class="github"><a href="https://github.com/tbreuss/my-website" target="_blank">GitHub</a></p>
+        <p class="hug">© {{ 'now'|date('Y') }} Thomas Breuss</p>
+    </div>
+</div>
+<script src="/assets/theme.js" defer></script>
+<script>
+  // compatibility: old hashbang links (#!/artikel) -> clean urls
+  if (location.hash.indexOf('#!/') === 0) location.replace(location.hash.slice(2))
+</script>
+</body>
+</html>

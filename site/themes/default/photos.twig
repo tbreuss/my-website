@@ -1,0 +1,13 @@
+{% extends "main.twig" %}
+
+{% block content %}
+<div class="photos">
+    <h2>Erlebnisse</h2>
+    {% for photo in site.data.photos %}
+        <div class="img">
+            <img data-src="/media/thumbs/{{ photo.id }}.{{ photo.extension }}" class="lazy">
+            <caption>{{ photo.date }} – {{ photo.name }}</caption>
+        </div>
+    {% endfor %}
+</div>
+{% endblock %}

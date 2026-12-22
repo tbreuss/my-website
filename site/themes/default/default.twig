@@ -1,0 +1,5 @@
+{% extends "main.twig" %}
+
+{% block content %}
+{{ content.default|trim_code_newline|raw }}
+{% endblock %}

@@ -1,8 +1,28 @@
+# netbeans project files
+nbproject
+
+# phpstorm project files
 .idea
-backend/config/main.php
-database
-node_modules
-vendor
-web/assets/media
-web/bin/main.js
-runtime/log/
+
+# composer itself
+composer.phar
+
+# composer vendor
+vendor/
+
+# mac DS_Store files
+.DS_Store
+
+# generated standalone theme exports
+/dist/
+
+# generated site configuration (see site/config/main.dist.php)
+/site/config/main.php
+
+# one-off migration scripts and hand-written content overrides
+/migrate.php
+/migration/
+
+# original photos (large files, not versioned)
+/site/media/originals/
+.openidea
