@@ -25,4 +25,5 @@ vendor/
 
 # original photos (large files, not versioned)
 /site/media/originals/
+/site/media/thumbs/
 .openidea
