@@ -33,7 +33,47 @@
     src: local("Open Sans Condensed Bold"),url("/assets/fonts/open-sans-condensed-v12-latin-700.woff2") format("woff2"),url("/assets/fonts/open-sans-condensed-v12-latin-700.woff") format("woff")
 }
 
+:root {
+    --bg: #f9f9f9;
+    --text: #5a5a5a;
+    --text-strong: #696969;
+    --text-muted: #a7a7a7;
+    --text-hover: #8d8d8d;
+    --link: #0077b5;
+    --accent: #d9534f;
+    --code-bg: #dadada;
+    --border: #ddd;
+}
+
+/* Dark palette: follows the OS setting unless the theme toggle overrides it. */
+@media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+        --bg: #161616;
+        --text: #c9c9c9;
+        --text-strong: #eeeeee;
+        --text-muted: #808080;
+        --text-hover: #eeeeee;
+        --link: #6cb8e6;
+        --accent: #e5736e;
+        --code-bg: #2b2b2b;
+        --border: #3d3d3d;
+    }
+}
+
+:root[data-theme="dark"] {
+    --bg: #161616;
+    --text: #c9c9c9;
+    --text-strong: #eeeeee;
+    --text-muted: #808080;
+    --text-hover: #eeeeee;
+    --link: #6cb8e6;
+    --accent: #e5736e;
+    --code-bg: #2b2b2b;
+    --border: #3d3d3d;
+}
+
 html {
+    background: var(--bg);
     font-family: "Gentium Book Basic",serif;
     font-size: 112.5%;
     -webkit-font-smoothing: antialiased;
@@ -129,7 +169,7 @@ code {
 }
 
 b {
-    color: #696969;
+    color: var(--text-strong);
     font-weight: bold;
 }
 
@@ -144,8 +184,8 @@ b {
 }
 
 body {
-    background: #f9f9f9;
-    color: #5a5a5a;
+    background: var(--bg);
+    color: var(--text);
     position: relative;
     max-width: 850px;
     height: 100%;
@@ -166,7 +206,7 @@ a {
 }
 
 a:hover {
-    color: #8d8d8d
+    color: var(--text-hover)
 }
 
 .sr-only {
@@ -182,12 +222,12 @@ a:hover {
 }
 
 ::-moz-selection {
-    background: #d9534f;
+    background: var(--accent);
     color: white
 }
 
 ::selection {
-    background: #d9534f;
+    background: var(--accent);
     color: white
 }
 
@@ -201,7 +241,7 @@ code {
     display: inline-block;
     vertical-align: baseline;
     font-family: inherit;
-    background: #dadada;
+    background: var(--code-bg);
     padding: 0 0.2rem;
     border-radius: 0.2rem;
     font-size: 0.9rem
@@ -233,7 +273,7 @@ pre>code {
     display: inline-block;
     vertical-align: middle;
     margin-right: 1rem;
-    color: #d9534f;
+    color: var(--accent);
     text-transform: uppercase;
     font-size: 2.2rem;
     font-weight: 700;
@@ -257,7 +297,7 @@ pre>code {
 }
 
 .site-title a:hover {
-    color: #d9534f;
+    color: var(--accent);
 }
 
 @media all and (max-width: 600px) {
@@ -309,7 +349,7 @@ pre>code {
     }
     .site-navigation li:after {
         content: "/";
-        color: #a7a7a7;
+        color: var(--text-muted);
         padding: 0 0.5rem
     }
 }
@@ -319,11 +359,34 @@ pre>code {
 }
 
 .site-navigation a:hover,.site-navigation .active {
-    color: #d9534f
+    color: var(--accent)
+}
+
+.theme-toggle {
+    background: none;
+    border: 0;
+    color: inherit;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    font-family: inherit;
+    font-size: 1rem;
+    line-height: 1;
+    padding: 0;
+    vertical-align: middle
+}
+
+.theme-toggle svg {
+    display: block;
+    transform: translateY(-2px)
+}
+
+.theme-toggle:hover {
+    color: var(--accent)
 }
 
 .site-footer {
-    color: #a7a7a7;
+    color: var(--text-muted);
     margin: 2.5rem 0 0 0;
     padding: 0.2rem 0 0 0;
     border-top: 1px solid;
@@ -331,7 +394,7 @@ pre>code {
 }
 
 .main a {
-    color: #0077b5;
+    color: var(--link);
 }
 
 .page-home .main>p:first-child {
@@ -349,12 +412,12 @@ pre>code {
 }
 
 a.shy {
-    color: #5a5a5a;
+    color: var(--text);
 }
 
 a.cache-warning {
     display: none;
-    background: #d9534f;
+    background: var(--accent);
     color: white;
     text-decoration: none;
     padding: 0.8rem;
@@ -381,7 +444,7 @@ div.album img {
     float:left;
     margin-top:3px;
     margin-right:10px;
-    border:1px solid #ddd;
+    border:1px solid var(--border);
 }
 
 @media all and (max-width: 600px) {

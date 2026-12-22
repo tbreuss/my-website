@@ -13,6 +13,9 @@ import {PageModel} from './models/PageModel'
 import {PhotoModel} from './models/PhotoModel'
 import {NotFoundView} from './views/NotFoundView'
 import {api} from "./api";
+import {initTheme} from './helpers/ThemeHelper'
+
+initTheme()
 
 m.route(document.body, '/', {
   '/portfolio': {
