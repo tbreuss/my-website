@@ -23,7 +23,7 @@ final class PhotosImportCommand extends Command
     public function __construct()
     {
         parent::__construct();
-        $this->sitePath = dirname(__DIR__, 3);
+        $this->sitePath = dirname(__DIR__, 2);
     }
 
     #[\Override]
