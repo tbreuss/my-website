@@ -3,7 +3,7 @@
 {% block content %}
 <div class="articles">
     <h2>{{ page.title }}</h2>
-    <div>{% if page.updated_at %}Letzte Änderung: {{ page.updated_display }}{% else %}Erstellt am: {{ page.created_display }}{% endif %} • Lesezeit: {{ page.reading_time }} Minuten</div>
+    <div>{% if page.updated_at %}Letzte Änderung: {{ page.updated_at|german_date }}{% else %}Erstellt am: {{ page.created_at|german_date }}{% endif %} • Lesezeit: {{ page.reading_time }} Minuten</div>
     <div>{{ content.default|trim_code_newline|raw }}</div>
     <p><a href="/artikel">Alle Artikel anzeigen</a></p>
 </div>

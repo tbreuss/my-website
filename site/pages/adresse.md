@@ -1,7 +1,5 @@
 ---
 title: "Adresse"
-layout: "default"
-browser_title: "Adresse // Thomas Breuss"
 ---
 
 ## Adresse

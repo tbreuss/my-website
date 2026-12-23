@@ -8,7 +8,7 @@
     <img alt="{{ photo.name }}" src="{{ ('/media/photos/' ~ photo.id ~ '.' ~ photo.extension)|imagine('gallery') }}" style="max-width: 100%;">
     <caption>{{ photo.date }} – {{ photo.name }}</caption>
 </div>
-{% set article = query(site.page_list).where('type=article').order('-updated_at').limit(1).all()|first %}
+{% set article = query(site.page_list).where('layout=article').order('-updated_at').limit(1).all()|first %}
 <p class="lead">Letzter Artikel</p>
 <p style="margin-top: 0.85rem;">
     <a href="{{ page_url(article.route) }}">{{ article.title }}</a><br>{{ article.abstract }}

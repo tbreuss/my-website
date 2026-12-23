@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="google-site-verification" content="tAP5VtcpL3YMRki-uW5DJlXlu8kQSqCRKVHZTHBmhkQ">
-    <title>{% if error is defined %}{{ error.code == 404 ? 'Seite nicht gefunden' : 'Fehler' }} // Thomas Breuss{% else %}{{ page.browser_title|default('Thomas Breuss') }}{% endif %}</title>
+    <title>{% if error is defined %}{{ error.code == 404 ? 'Seite nicht gefunden' : 'Fehler' }} // Thomas Breuss{% elseif page.layout == 'home' %}Thomas Breuss{% elseif page.layout == 'article' %}{{ page.title }} // Artikel // Thomas Breuss{% else %}{{ page.title|default('Thomas Breuss') }} // Thomas Breuss{% endif %}</title>
     <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
     <link rel="preload" href="/assets/fonts/gentium-book-basic-v8-latin-regular.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="/assets/fonts/open-sans-condensed-v12-latin-300.woff2" as="font" type="font/woff2" crossorigin>
@@ -27,7 +27,7 @@
             {% apply spaceless %}
             <ul>
                 {% set route = page.route ?? '' %}
-                <li class="site-navigation__portfolio"><a href="/portfolio"{% if route == 'portfolio' %} class="active"{% endif %}>Portfolio</a></li>
+                <li class="site-navigation__projekte"><a href="/projekte"{% if route == 'projekte' %} class="active"{% endif %}>Projekte</a></li>
                 <li class="site-navigation__artikel"><a href="/artikel"{% if route starts with 'artikel' %} class="active"{% endif %}>Artikel</a></li>
                 <li class="site-navigation__erlebnisse"><a href="/erlebnisse"{% if route == 'erlebnisse' %} class="active"{% endif %}>Erlebnisse</a></li>
                 <li><button class="theme-toggle" type="button" aria-label="Hell/Dunkel umschalten" title="Hell/Dunkel umschalten"></button></li>

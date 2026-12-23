@@ -1,14 +1,10 @@
 ---
 title: "Neulich bei der Online-Zertifizierung"
 layout: "article"
-type: "article"
-browser_title: "Neulich bei der Online-Zertifizierung // Artikel // Thomas Breuss"
 abstract: "Ich bin jetzt stolzer ISTQB Certified Tester ;-) Hier erfahrt ihr, was ich bei der Onlineprüfung von zu hause aus über einen - nicht ganz unbekannten - Provider erlebt habe."
 reading_time: 2
 created_at: "2021-09-20 12:05:42"
 updated_at: "2021-09-20 12:05:42"
-created_display: "20. September 2021"
-updated_display: "20. September 2021"
 ---
 
 Ich bin jetzt stolzer ISTQB Certified Tester ;-)

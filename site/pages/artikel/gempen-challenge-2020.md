@@ -1,14 +1,10 @@
 ---
 title: "Gempen Challenge 2020"
 layout: "article"
-type: "article"
-browser_title: "Gempen Challenge 2020 // Artikel // Thomas Breuss"
 abstract: "Anfang Jahr entstand spontan die Idee, einmal pro Woche mit dem Fahrrad auf den Gempen, den Basler Hausberg, zu fahren. Aus der Idee wurde Realität, und so entstand die Gempen Challenge 52/X. \n"
 reading_time: 2
 created_at: "2020-05-03 16:29:42"
 updated_at: "2020-09-14 21:00:18"
-created_display: " 3. Mai 2020"
-updated_display: "14. September 2020"
 ---
 
 Anfang Jahr entstand spontan die Idee, einmal pro Woche mit dem Fahrrad auf den Gempen, den Basler Hausberg, zu fahren. 

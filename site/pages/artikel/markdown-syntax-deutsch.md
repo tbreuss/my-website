@@ -1,14 +1,10 @@
 ---
 title: "Markdown-Syntax in Deutsch"
 layout: "article"
-type: "article"
-browser_title: "Markdown-Syntax in Deutsch // Artikel // Thomas Breuss"
 abstract: "Als kleine Hilfe - vor allem für mich selber - habe ich mir die Markdown-Syntax in Deutsch besorgt und ein klein wenig aufgebessert."
 reading_time: 1
 created_at: "2020-01-02 12:00:00"
 updated_at: ""
-created_display: " 2. Januar 2020"
-updated_display: ""
 ---
 
 <!--

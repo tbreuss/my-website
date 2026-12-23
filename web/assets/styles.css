@@ -516,11 +516,6 @@ img.lazy[data-src] {
     margin-top: 0.85rem;
 }
 
-.main.page-home strong {
-    color: var(--text-strong);
-    font-weight: bold;
-}
-
 .main.page-portfolio strong {
     color: var(--text-strong);
     font-weight: bold;

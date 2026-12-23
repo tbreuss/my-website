@@ -1,14 +1,10 @@
 ---
 title: "Lokale Entwicklungsumgebung mit dnsmasq, Docker und Traefik"
 layout: "article"
-type: "article"
-browser_title: "Lokale Entwicklungsumgebung mit dnsmasq, Docker und Traefik // Artikel // Thomas Breuss"
 abstract: "Die Zeiten von MAMP, XAMP und anderen Ressourcenintensiven Entwicklungsumgebungen sind glücklicherweise vorbei. In diesem Artikel beschreibe ich, wie mit dnsmasq, Docker und Traefik eine einfache lokale Entwicklungsumgebung aufgebaut werden kann."
 reading_time: 5
 created_at: "2019-05-01 12:00:00"
 updated_at: "2019-05-01 12:00:00"
-created_display: " 1. Mai 2019"
-updated_display: " 1. Mai 2019"
 ---
 
 Die Zeiten von MAMP, XAMP und anderen Ressourcenintensiven Entwicklungsumgebungen sind glücklicherweise vorbei. In diesem Artikel beschreibe ich, wie mit dnsmasq, Docker und Traefik eine einfache lokale Entwicklungsumgebung auf einem MacOS Catalina aufgebaut werden kann. 

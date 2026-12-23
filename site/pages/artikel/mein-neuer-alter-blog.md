@@ -1,14 +1,10 @@
 ---
 title: "Mein neuer alter Blog"
 layout: "article"
-type: "article"
-browser_title: "Mein neuer alter Blog // Artikel // Thomas Breuss"
 abstract: "Mein neuer alter Blog über das bässte Instrument der Welt. "
 reading_time: 1
 created_at: "2016-08-28 12:00:00"
 updated_at: "2016-08-28 12:00:00"
-created_display: "28. August 2016"
-updated_display: "28. August 2016"
 ---
 
 ![](/media/articles/electricbass.jpeg)

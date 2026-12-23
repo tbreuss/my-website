@@ -1,14 +1,10 @@
 ---
 title: "Zabbix auf einem Raspberry Pi3 installieren"
 layout: "article"
-type: "article"
-browser_title: "Zabbix auf einem Raspberry Pi3 installieren // Artikel // Thomas Breuss"
 abstract: "Zabbix ist ein Open-Source-Netzwerk-Monitoringsystem, das der Überwachung von IT-Infrastrukturen dient. Bei verschiedenen Spielereien mit einem Raspberry Pi 3 hatte ich dieses Monitoringsystem installiert und damit einige eigenen Services und Wesites"
 reading_time: 2
 created_at: "2017-05-25 12:00:00"
 updated_at: "2017-05-25 12:00:00"
-created_display: "25. Mai 2017"
-updated_display: "25. Mai 2017"
 ---
 
 [Zabbix](https://www.zabbix.com) ist ein verbreitetes Open-Source-Netzwerk-Monitoringsystem, das der Überwachung von IT-Infrastrukturen dient. Bei verschiedenen Spielereien mit einem Raspberry Pi 3 hatte ich dieses Monitoringsystem installiert und damit einige eigenen Services und Wesites überwacht.
@@ -213,5 +209,5 @@ sudo apt-get install \
 
 ### Kürzere Installations-Anleitung
 
-Die folgende Installations-Anleitung ist wesentlich kürzer und basiert auf der neuen Zabbix Version 3.  
+Die folgende Installations-Anleitung ist wesentlich kürzer und basiert auf der neuen Zabbix Version 3.\
 <http://devopsish.blogspot.ch/2016/05/installing-zabbix-3-on-raspberry-pi.html>

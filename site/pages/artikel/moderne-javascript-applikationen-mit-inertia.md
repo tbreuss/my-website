@@ -1,14 +1,10 @@
 ---
 title: "Moderne JavaScript-Applikationen mit Inertia.js"
 layout: "article"
-type: "article"
-browser_title: "Moderne JavaScript-Applikationen mit Inertia.js // Artikel // Thomas Breuss"
 abstract: "Benötigen wir wirklich für jedes moderne und aktuelle Webprojekt eine API inklusive ihrer komplexen Abhängigkeiten?\nMit Inertia.js gibt es ein neues und pragmatisches Framework, das eine Lösung für dieses Dilemma verspricht."
 reading_time: 2
 created_at: "2020-02-26 11:29:56"
 updated_at: "2020-02-26 11:29:56"
-created_display: "26. Februar 2020"
-updated_display: "26. Februar 2020"
 ---
 
 ![](/media/articles/inertia-head.png)

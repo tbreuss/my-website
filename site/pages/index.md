@@ -1,14 +1,12 @@
 ---
-title: "Home"
 layout: "home"
-browser_title: "Thomas Breuss"
 ---
 
-## 👋 Hallo! Ich bin's, Thomas.
+## 👋 Schön, dass du da bist – ich bin Thomas.
 
-Ich arbeite als Informatiker und bin als **ICT-Qualitätsmanager** und **Software-Entwickler** bei der zvoove Switzerland AG in Basel tätig. Beispiele meiner beruflichen/privaten IT-Interessen findest du auf meinem [GitHub Profil](https://github.com/tbreuss) oder in meinem [Portfolio](/portfolio).
+Ich bin Informatiker und arbeite bei der zvoove Switzerland AG in Basel als Product Owner und Software-Entwickler. Einblicke in meine beruflichen und privaten IT-Projekte findest du in der Rubrik [Projekte](/projekte) oder auf [GitHub](https://github.com/tbreuss).
 
-In meiner Freizeit bin ich viel [mit dem Rad und zu Fuss](/erlebnisse) oder mit der Kamera unterwegs oder mache [Musik](/musik) (leider viel zu wenig).
+In meiner Freizeit bin ich viel [mit dem Rad und zu Fuss](/erlebnisse) oder mit der Kamera unterwegs – [Musik](/musik) mache ich leider viel zu wenig.
 
-Falls du mich erreichen willst, kannst du das via [Facebook](https://www.facebook.com/thomas.breuss), [Twitter](https://twitter.com/breussthomas) oder [LinkedIn](https://ch.linkedin.com/in/thomasbreuss), und natürlich auch auf dem guten alten [Postweg](/adresse) tun.
+Erreichen kannst du mich via [Facebook](https://www.facebook.com/thomas.breuss), [Twitter](https://twitter.com/breussthomas) oder [LinkedIn](https://ch.linkedin.com/in/thomasbreuss) – oder ganz klassisch auf dem guten alten [Postweg](/adresse).
 

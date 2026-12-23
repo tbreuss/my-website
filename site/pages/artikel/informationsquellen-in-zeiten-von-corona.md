@@ -1,14 +1,10 @@
 ---
 title: "Informationsquellen in Zeiten von Corona"
 layout: "article"
-type: "article"
-browser_title: "Informationsquellen in Zeiten von Corona // Artikel // Thomas Breuss"
 abstract: "In Zeiten von Corona braucht es etwas Aufwand, verlässliche Quellen zu finden. \nHier sind einige Websites, die meiner Meinung nach gut recherchierte Informationen anbieten, und das nicht nur zu Covid-19.\n"
 reading_time: 1
 created_at: "2020-09-14 21:11:35"
 updated_at: "2020-09-14 21:11:35"
-created_display: "14. September 2020"
-updated_display: "14. September 2020"
 ---
 
 In Zeiten von Corona braucht es etwas Aufwand, verlässliche Quellen zu finden. 
