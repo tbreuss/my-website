@@ -57,7 +57,7 @@ final class PhotosImportCommand extends Command
         $numMsg = imap_num_msg($mailbox);
         for ($num = 1; $num <= $numMsg; $num++) {
             $structure = imap_fetchstructure($mailbox, $num, 0);
-            $header = imap_header($mailbox, $num);
+            $header = imap_headerinfo($mailbox, $num);
             $subject = imap_utf8($header->subject ?? '');
             [$date, $name] = $this->parseSubject($subject);
 
