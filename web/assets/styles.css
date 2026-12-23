@@ -464,6 +464,20 @@ div.album img {
     margin-bottom: 1rem;
 }
 
+.photos .img {
+    display: table;
+    margin: 0 auto 1rem;
+}
+
+.photos .img img {
+    display: block;
+}
+
+.photos .img-caption {
+    display: block;
+    margin-top: 5px;
+}
+
 .img caption {
     display: block;
     max-width: 100%;

@@ -5,8 +5,8 @@
     <h2>Erlebnisse</h2>
     {% for photo in site.data.photos %}
         <div class="img">
-            <img data-src="/media/thumbs/{{ photo.id }}.{{ photo.extension }}" class="lazy">
-            <caption>{{ photo.date }} – {{ photo.name }}</caption>
+            <img data-src="{{ ('/media/photos/' ~ photo.id ~ '.' ~ photo.extension)|imagine('gallery') }}" class="lazy">
+            <span class="img-caption">{{ photo.date }} – {{ photo.name }}</span>
         </div>
     {% endfor %}
 </div>

@@ -30,7 +30,7 @@ Open <http://localhost:8888> in your browser.
       config/         Configuration (main.php is local, see main.dist.php)
       data/           Structured data (albums, photos)
       extend/         Local extensions (commands, Twig filters)
-      media/          Media library (article images, covers, thumbs, originals)
+      media/          Media library (article images, covers, originals)
       pages/          Content (Markdown, one file per page)
       runtime/        Cache and log files (must be writable)
       themes/         Twig layouts and templates
@@ -40,7 +40,7 @@ Open <http://localhost:8888> in your browser.
       index.php       Application entry point
     vendor/           Composer dependencies (not versioned)
 
-Not versioned: `site/config/main.php`, `site/media/originals/` and `vendor/`.
+Not versioned: `site/config/main.php`, `site/media/photos/` and `vendor/`.
 
 ## Console
 
@@ -55,5 +55,5 @@ Not versioned: `site/config/main.php`, `site/media/originals/` and `vendor/`.
 ## Deployment
 
 Point the document root to `web/`. Apache needs the rewrite rules from
-`web/.htaccess`. `site/config/main.php` and `site/media/originals/` are not
+`web/.htaccess`. `site/config/main.php` and `site/media/photos/` are not
 versioned and must be provided on the server.

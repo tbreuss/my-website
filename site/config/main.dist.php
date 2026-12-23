@@ -7,10 +7,24 @@ return [
     'language' => 'de',
     'locale' => 'de_DE',
     'theme' => 'default',
-    'enabledPlugins' => 'twig,markdown',
+    'enabledPlugins' => 'twig,markdown,imagine',
     'plugins' => [
         'markdown' => [
             'flavor' => 'gfm',
+        ],
+        'imagine' => [
+            'collections' => [
+                'gallery' => [
+                    'cache' => true,
+                    'quality' => 90,
+                    'filters' => [
+                        'thumbnail' => [
+                            'size' => [800, 800],
+                            'mode' => 'inset',
+                        ],
+                    ],
+                ],
+            ],
         ],
     ],
     'components' => [
@@ -20,7 +34,7 @@ return [
     ],
     'imap' => [
         'mailbox' => '{mail.example.com:993/imap/ssl}INBOX',
-        'username' => 'foto@example.com',
-        'password' => 'secret',
+        'username' => '<username>',
+        'password' => '<password>',
     ],
 ];

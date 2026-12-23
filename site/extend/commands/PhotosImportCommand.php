@@ -2,9 +2,6 @@
 
 declare(strict_types=1);
 
-use Imagine\Gd\Imagine;
-use Imagine\Image\Box;
-use Imagine\Image\ImageInterface;
 use Symfony\Component\Console\Attribute\AsCommand;
 use Symfony\Component\Console\Command\Command;
 use Symfony\Component\Console\Input\InputInterface;
@@ -12,7 +9,8 @@ use Symfony\Component\Console\Output\OutputInterface;
 
 /**
  * Imports photo attachments from the mailbox configured under "imap" in
- * site/config/main.php, stores original + thumbnail and updates photos.json.
+ * site/config/main.php, stores the originals and updates photos.json.
+ * Scaled images are generated on the fly by the imagine plugin.
  *
  * Intended to be run by a cron job:
  *   php vendor/bin/herbie photos:import
@@ -21,13 +19,11 @@ use Symfony\Component\Console\Output\OutputInterface;
 final class PhotosImportCommand extends Command
 {
     private string $sitePath;
-    private Imagine $imagine;
 
     public function __construct()
     {
         parent::__construct();
         $this->sitePath = dirname(__DIR__, 3);
-        $this->imagine = new Imagine();
     }
 
     #[\Override]
@@ -94,7 +90,7 @@ final class PhotosImportCommand extends Command
     }
 
     /**
-     * Saves original and thumbnail and adds the entry to photos.json.
+     * Saves the original and adds the entry to photos.json.
      */
     private function importPhoto(string $encoded, string $extension, string $name, string $date): int
     {
@@ -102,15 +98,10 @@ final class PhotosImportCommand extends Command
         $photos = json_decode((string)file_get_contents($photosFile), true) ?: [];
         $id = $photos === [] ? 1 : max(array_column($photos, 'id')) + 1;
 
-        $originalFile = sprintf('%s/media/originals/%d.%s', $this->sitePath, $id, $extension);
+        $originalFile = sprintf('%s/media/photos/%d.%s', $this->sitePath, $id, $extension);
         if (file_put_contents($originalFile, $encoded) === false) {
             throw new RuntimeException(sprintf('File %s could not be written.', $originalFile));
         }
-
-        $thumbFile = sprintf('%s/media/thumbs/%d.%s', $this->sitePath, $id, $extension);
-        $this->imagine->open($originalFile)
-            ->thumbnail(new Box(800, 450), ImageInterface::THUMBNAIL_OUTBOUND)
-            ->save($thumbFile, ['quality' => 90]);
 
         $photos[] = [
             'id' => $id,

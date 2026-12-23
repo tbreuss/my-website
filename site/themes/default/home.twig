@@ -5,7 +5,7 @@
 {% set photo = site.data.photos|first %}
 <p class="lead">Zuletzt erlebt</p>
 <div class="img" style="margin-top: 0.85rem;">
-    <img alt="{{ photo.name }}" src="/media/thumbs/{{ photo.id }}.{{ photo.extension }}" style="max-width: 100%;">
+    <img alt="{{ photo.name }}" src="{{ ('/media/photos/' ~ photo.id ~ '.' ~ photo.extension)|imagine('gallery') }}" style="max-width: 100%;">
     <caption>{{ photo.date }} – {{ photo.name }}</caption>
 </div>
 {% set article = query(site.page_list).where('type=article').order('-updated_at').limit(1).all()|first %}

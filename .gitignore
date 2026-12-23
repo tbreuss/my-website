@@ -24,6 +24,6 @@ vendor/
 /migration/
 
 # original photos (large files, not versioned)
-/site/media/originals/
+/site/media/photos/
 /site/media/thumbs/
 .openidea
