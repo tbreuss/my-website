@@ -77,7 +77,7 @@ final class PhotosImportCommand extends Command
                 $imported++;
             }
 
-            imap_delete($mailbox, $num);
+            imap_delete($mailbox, (string)$num);
         }
 
         if ($numMsg > 0) {
