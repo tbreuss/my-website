@@ -27,9 +27,9 @@
             {% apply spaceless %}
             <ul>
                 {% set route = page.route ?? '' %}
+                <li class="site-navigation__erlebnisse"><a href="/erlebnisse"{% if route == 'erlebnisse' %} class="active"{% endif %}>Erlebnisse</a></li>
                 <li class="site-navigation__projekte"><a href="/projekte"{% if route == 'projekte' %} class="active"{% endif %}>Projekte</a></li>
                 <li class="site-navigation__artikel"><a href="/artikel"{% if route starts with 'artikel' %} class="active"{% endif %}>Artikel</a></li>
-                <li class="site-navigation__erlebnisse"><a href="/erlebnisse"{% if route == 'erlebnisse' %} class="active"{% endif %}>Erlebnisse</a></li>
                 <li><button class="theme-toggle" type="button" aria-label="Hell/Dunkel umschalten" title="Hell/Dunkel umschalten"></button></li>
             </ul>
             {% endapply %}
