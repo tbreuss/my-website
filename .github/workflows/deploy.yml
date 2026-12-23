@@ -1,0 +1,49 @@
+name: Deploy
+
+on:
+  push:
+    branches:
+      - master
+  workflow_dispatch:
+
+concurrency:
+  group: deploy
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          extensions: gd
+          coverage: none
+
+      - name: Install composer dependencies
+        run: composer install --no-dev --prefer-dist --no-progress --optimize-autoloader --ignore-platform-req=ext-imap
+
+      - name: Deploy with rsync
+        env:
+          SSH_HOST: ${{ secrets.SSH_HOST }}
+          SSH_USER: ${{ secrets.SSH_USERNAME }}
+          SSH_PASSWORD: ${{ secrets.SSH_PASSWORD }}
+          SSH_PORT: ${{ secrets.SSH_PORT || 22 }}
+          TARGET: /home/tbreusst/public_html/ch.tebe/
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq rsync sshpass
+          # --delete removes stale files, the excludes protect data that only
+          # lives on the server (media, config, caches, logs).
+          sshpass -p "$SSH_PASSWORD" rsync -az --delete \
+            -e "ssh -p $SSH_PORT -o StrictHostKeyChecking=accept-new" \
+            --exclude '.git/' \
+            --exclude 'site/config/main.php' \
+            --exclude 'site/media/photos/' \
+            --exclude 'site/runtime/cache/' \
+            --exclude 'site/runtime/log/' \
+            --exclude 'web/cache/' \
+            ./ "$SSH_USER@$SSH_HOST:$TARGET"
