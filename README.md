@@ -40,7 +40,9 @@ Open <http://localhost:8888> in your browser.
       index.php       Application entry point
     vendor/           Composer dependencies (not versioned)
 
-Not versioned: `site/config/main.php`, `site/media/photos/` and `vendor/`.
+Not versioned: `site/config/main.php`, `site/config/data/users.json` (admin
+credentials, generated from `users.dist.json`), `site/media/photos/` and
+`vendor/`.
 
 ## Console
 

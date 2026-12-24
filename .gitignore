@@ -19,6 +19,17 @@ vendor/
 # generated site configuration (see site/config/main.dist.php)
 /site/config/main.php
 
+# admin credentials (password hashes, generate from users.dist.json)
+/site/config/data/users.json
+
+# published admin assets (copied from the vendor plugin at runtime)
+/web/assets/admin/
+
+# admin runtime state (backups, trash, login throttle)
+/site/runtime/admin-backups/
+/site/runtime/admin-trash/
+/site/runtime/admin-login-throttle/
+
 # one-off migration scripts and hand-written content overrides
 /migrate.php
 /migration/

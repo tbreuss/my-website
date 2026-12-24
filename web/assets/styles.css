@@ -442,6 +442,8 @@ div.album {
 
 div.album img {
     float:left;
+    width:117px;
+    height:auto;
     margin-top:3px;
     margin-right:10px;
     border:1px solid var(--border);

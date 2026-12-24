@@ -2,19 +2,27 @@
 
 {% block content %}
 {{ content.default|trim_code_newline|raw }}
-{% for section in site.data.albums.sections %}
-<h2>{{ section.heading }}</h2>
+{% set currentHeading = null %}
+{% for album in site.data.albums %}
+{% if album.heading != currentHeading %}
+{% if currentHeading is not null %}
+<div style="clear:both"></div>
+</p>
+{% endif %}
+<h2>{{ album.heading }}</h2>
 
 <p>
-{% for album in section.albums %}
+{% set currentHeading = album.heading %}
+{% endif %}
 <div class="album">
-    {% if album.image %}<img src="{{ album.image }}"{% if album.width %} width="{{ album.width }}"{% endif %} alt="">{% endif %}
-    <{{ album.titleTag }}>{{ album.title }}</{{ album.titleTag }}><br>
+    {% if album.image %}<img src="{{ album.image }}" alt="">{% endif %}
+    <strong>{{ album.title }}</strong><br>
     {% for line in album.lines %}{{ line }}{% if not loop.last %}<br>{% endif %}{% endfor %}
 </div>
 {% endfor %}
+{% if currentHeading is not null %}
 <div style="clear:both"></div>
 
 </p>
-{% endfor %}
+{% endif %}
 {% endblock %}

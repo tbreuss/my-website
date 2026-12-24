@@ -1,0 +1,30 @@
+{
+    "id": {
+        "label": "ID",
+        "type": "number",
+        "min": 1,
+        "step": 1,
+        "hint": "Dateiname der Bilddatei unter media/photos: <id>.<extension>"
+    },
+    "extension": {
+        "label": "Endung",
+        "type": "dropdownlist",
+        "items": {
+            "jpeg": "JPEG",
+            "jpg": "JPG",
+            "png": "PNG"
+        }
+    },
+    "name": {
+        "label": "Name",
+        "type": "text",
+        "placeholder": "z. B. Chasseral Krete"
+    },
+    "date": {
+        "label": "Datum",
+        "type": "text",
+        "pattern": "[0-9]{2}\\.[0-9]{2}\\.[0-9]{4}",
+        "placeholder": "TT.MM.JJJJ",
+        "hint": "Format TT.MM.JJJJ wie beim Import (photos:import), z. B. 13.07.2026"
+    }
+}

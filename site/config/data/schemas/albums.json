@@ -1,0 +1,26 @@
+{
+    "heading": {
+        "label": "Bereich",
+        "type": "dropdownlist",
+        "items": {
+            "Bassist": "Bassist",
+            "Tontechniker": "Tontechniker"
+        },
+        "hint": "Gruppenüberschrift auf der Musik-Seite"
+    },
+    "image": {
+        "label": "Bild",
+        "type": "url",
+        "placeholder": "/media/covers/…",
+        "hint": "Pfad unter media/covers; leer lassen, wenn kein Cover vorhanden ist"
+    },
+    "title": {
+        "label": "Titel",
+        "type": "text"
+    },
+    "lines": {
+        "label": "Zeilen",
+        "type": "multitext",
+        "hint": "Jede Zeile wird unter dem Titel ausgegeben, z. B. Albumname, Genre, Jahr"
+    }
+}

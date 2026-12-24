@@ -7,7 +7,7 @@ return [
     'language' => 'de',
     'locale' => 'de_DE',
     'theme' => 'default',
-    'enabledPlugins' => 'twig,markdown,imagine',
+    'enabledPlugins' => 'twig,markdown,imagine,admin',
     'plugins' => [
         'markdown' => [
             'flavor' => 'gfm',

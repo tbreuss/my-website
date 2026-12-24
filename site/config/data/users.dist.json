@@ -1,0 +1,7 @@
+{
+    "thomas": {
+        "password": "<password_hash output>",
+        "language": "de",
+        "role": "admin"
+    }
+}

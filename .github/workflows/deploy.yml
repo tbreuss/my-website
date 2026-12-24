@@ -42,8 +42,12 @@ jobs:
             -e "ssh -p $SSH_PORT -o StrictHostKeyChecking=accept-new" \
             --exclude '.git/' \
             --exclude 'site/config/main.php' \
+            --exclude 'site/config/data/users.json' \
             --exclude 'site/media/photos/' \
             --exclude 'site/runtime/cache/' \
             --exclude 'site/runtime/log/' \
+            --exclude 'site/runtime/admin-backups/' \
+            --exclude 'site/runtime/admin-trash/' \
+            --exclude 'site/runtime/admin-login-throttle/' \
             --exclude 'web/cache/' \
             ./ "$SSH_USER@$SSH_HOST:$TARGET"
